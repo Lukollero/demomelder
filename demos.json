@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-28T21:42:31.932Z",
-  "heute": "2026-11-28",
+  "generatedAt": "2026-11-29T13:25:19.855Z",
+  "heute": "2026-11-29",
   "quellen": [
     {
       "key": "eintopf",
       "name": "eintopf.info",
       "ok": true,
       "count": 1,
-      "ms": 2680,
+      "ms": 2525,
       "error": null
     },
     {
@@ -15,7 +15,7 @@
       "name": "Friedenskooperative",
       "ok": true,
       "count": 0,
-      "ms": 1682,
+      "ms": 1474,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "name": "DemokraTEAM",
       "ok": true,
       "count": 0,
-      "ms": 519,
+      "ms": 7354,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "name": "PRÜF (demokrateam)",
       "ok": true,
       "count": 1,
-      "ms": 264,
+      "ms": 1695,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "name": "Fridays for Future",
       "ok": true,
       "count": 0,
-      "ms": 2636,
+      "ms": 1634,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "name": "Montagsdemo (Parkschützer)",
       "ok": true,
       "count": 8,
-      "ms": 1446,
+      "ms": 1139,
       "error": null
     },
     {
