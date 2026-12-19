@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T18:51:13.150Z",
-  "heute": "2026-12-18",
+  "generatedAt": "2026-12-19T10:04:03.577Z",
+  "heute": "2026-12-19",
   "quellen": [
     {
       "key": "eintopf",
       "name": "eintopf.info",
       "ok": true,
       "count": 0,
-      "ms": 3119,
+      "ms": 2581,
       "error": null
     },
     {
@@ -15,7 +15,7 @@
       "name": "Friedenskooperative",
       "ok": true,
       "count": 0,
-      "ms": 1962,
+      "ms": 1647,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "name": "DemokraTEAM",
       "ok": true,
       "count": 0,
-      "ms": 5715,
+      "ms": 17801,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "name": "PRÜF (demokrateam)",
       "ok": true,
       "count": 1,
-      "ms": 230,
+      "ms": 165,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "name": "Fridays for Future",
       "ok": true,
       "count": 0,
-      "ms": 1095,
+      "ms": 2369,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "name": "Montagsdemo (Parkschützer)",
       "ok": true,
       "count": 8,
-      "ms": 1274,
+      "ms": 1083,
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "datum": "2027-01-09",
       "zeit": "14:00",
       "endeZeit": null,
-      "ort": "Stuttgart, Ort tba",
+      "ort": "Stuttgart, Oberer Schlossgarten",
       "beschreibung": null,
       "url": "https://www.demokrateam.org/aktionen/pruef-baden-wuerttemberg/",
       "kategorien": [],
