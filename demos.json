@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T22:02:32.077Z",
-  "heute": "2026-12-21",
+  "generatedAt": "2026-12-22T11:38:31.893Z",
+  "heute": "2026-12-22",
   "quellen": [
     {
       "key": "eintopf",
       "name": "eintopf.info",
       "ok": true,
       "count": 0,
-      "ms": 2445,
+      "ms": 3389,
       "error": null
     },
     {
@@ -15,7 +15,7 @@
       "name": "Friedenskooperative",
       "ok": true,
       "count": 0,
-      "ms": 1841,
+      "ms": 2045,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "name": "DemokraTEAM",
       "ok": true,
       "count": 0,
-      "ms": 844,
+      "ms": 975,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "name": "PRÜF (demokrateam)",
       "ok": true,
       "count": 1,
-      "ms": 219,
+      "ms": 433,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "name": "Fridays for Future",
       "ok": true,
       "count": 0,
-      "ms": 679,
+      "ms": 1946,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "name": "Montagsdemo (Parkschützer)",
       "ok": true,
       "count": 8,
-      "ms": 988,
+      "ms": 1324,
       "error": null
     },
     {
@@ -62,20 +62,6 @@
   "anzahl": 9,
   "demos": [
     {
-      "titel": "836. Montagsdemo gegen Stuttgart 21",
-      "datum": "2026-12-21",
-      "zeit": "18:00",
-      "endeZeit": null,
-      "ort": "Schlossplatz, Stuttgart",
-      "beschreibung": "Wöchentliche Kundgebung der Parkschützer:innen (seit 2010).",
-      "url": "https://www.bei-abriss-aufstand.de/",
-      "kategorien": [],
-      "quelle": "Montagsdemo (Parkschützer)",
-      "spektrum": "Stuttgart 21",
-      "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2026-12-21-0"
-    },
-    {
       "titel": "837. Montagsdemo gegen Stuttgart 21",
       "datum": "2026-12-28",
       "zeit": "18:00",
@@ -87,7 +73,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2026-12-28-1"
+      "id": "Montagsdemo (Parkschützer)-2026-12-28-0"
     },
     {
       "titel": "838. Montagsdemo gegen Stuttgart 21",
@@ -101,7 +87,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-01-04-2"
+      "id": "Montagsdemo (Parkschützer)-2027-01-04-1"
     },
     {
       "titel": "PRÜF Baden-Württemberg",
@@ -115,7 +101,7 @@
       "quelle": "PRÜF (demokrateam)",
       "spektrum": "gegen rechts",
       "weitereQuellen": [],
-      "id": "PRÜF (demokrateam)-2027-01-09-3"
+      "id": "PRÜF (demokrateam)-2027-01-09-2"
     },
     {
       "titel": "839. Montagsdemo gegen Stuttgart 21",
@@ -129,7 +115,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-01-11-4"
+      "id": "Montagsdemo (Parkschützer)-2027-01-11-3"
     },
     {
       "titel": "840. Montagsdemo gegen Stuttgart 21",
@@ -143,7 +129,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-01-18-5"
+      "id": "Montagsdemo (Parkschützer)-2027-01-18-4"
     },
     {
       "titel": "841. Montagsdemo gegen Stuttgart 21",
@@ -157,7 +143,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-01-25-6"
+      "id": "Montagsdemo (Parkschützer)-2027-01-25-5"
     },
     {
       "titel": "842. Montagsdemo gegen Stuttgart 21",
@@ -171,7 +157,7 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-02-01-7"
+      "id": "Montagsdemo (Parkschützer)-2027-02-01-6"
     },
     {
       "titel": "843. Montagsdemo gegen Stuttgart 21",
@@ -185,7 +171,21 @@
       "quelle": "Montagsdemo (Parkschützer)",
       "spektrum": "Stuttgart 21",
       "weitereQuellen": [],
-      "id": "Montagsdemo (Parkschützer)-2027-02-08-8"
+      "id": "Montagsdemo (Parkschützer)-2027-02-08-7"
+    },
+    {
+      "titel": "844. Montagsdemo gegen Stuttgart 21",
+      "datum": "2027-02-15",
+      "zeit": "18:00",
+      "endeZeit": null,
+      "ort": "Schlossplatz, Stuttgart",
+      "beschreibung": "Wöchentliche Kundgebung der Parkschützer:innen (seit 2010).",
+      "url": "https://www.bei-abriss-aufstand.de/",
+      "kategorien": [],
+      "quelle": "Montagsdemo (Parkschützer)",
+      "spektrum": "Stuttgart 21",
+      "weitereQuellen": [],
+      "id": "Montagsdemo (Parkschützer)-2027-02-15-8"
     }
   ]
 }
