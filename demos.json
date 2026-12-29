@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:35:06.822Z",
+  "generatedAt": "2026-12-29T21:10:52.383Z",
   "heute": "2026-12-29",
   "quellen": [
     {
@@ -7,7 +7,7 @@
       "name": "eintopf.info",
       "ok": true,
       "count": 0,
-      "ms": 2528,
+      "ms": 2256,
       "error": null
     },
     {
@@ -15,7 +15,7 @@
       "name": "Friedenskooperative",
       "ok": true,
       "count": 0,
-      "ms": 1225,
+      "ms": 2319,
       "error": null
     },
     {
@@ -23,7 +23,7 @@
       "name": "DemokraTEAM",
       "ok": true,
       "count": 0,
-      "ms": 477,
+      "ms": 33496,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "name": "PRÜF (demokrateam)",
       "ok": true,
       "count": 1,
-      "ms": 185,
+      "ms": 1730,
       "error": null
     },
     {
@@ -39,7 +39,7 @@
       "name": "Fridays for Future",
       "ok": true,
       "count": 0,
-      "ms": 4090,
+      "ms": 1665,
       "error": null
     },
     {
@@ -47,7 +47,7 @@
       "name": "Montagsdemo (Parkschützer)",
       "ok": true,
       "count": 8,
-      "ms": 831,
+      "ms": 1057,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
   "anzahl": 9,
   "demos": [
     {
-      "titel": "890. Montagsdemo gegen Stuttgart 21",
+      "titel": "889. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-01-04",
       "zeit": "18:00",
       "endeZeit": null,
@@ -90,7 +90,7 @@
       "id": "PRÜF (demokrateam)-2027-01-09-1"
     },
     {
-      "titel": "891. Montagsdemo gegen Stuttgart 21",
+      "titel": "890. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-01-11",
       "zeit": "18:00",
       "endeZeit": null,
@@ -104,7 +104,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-01-11-2"
     },
     {
-      "titel": "892. Montagsdemo gegen Stuttgart 21",
+      "titel": "891. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-01-18",
       "zeit": "18:00",
       "endeZeit": null,
@@ -118,7 +118,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-01-18-3"
     },
     {
-      "titel": "893. Montagsdemo gegen Stuttgart 21",
+      "titel": "892. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-01-25",
       "zeit": "18:00",
       "endeZeit": null,
@@ -132,7 +132,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-01-25-4"
     },
     {
-      "titel": "894. Montagsdemo gegen Stuttgart 21",
+      "titel": "893. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-02-01",
       "zeit": "18:00",
       "endeZeit": null,
@@ -146,7 +146,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-02-01-5"
     },
     {
-      "titel": "895. Montagsdemo gegen Stuttgart 21",
+      "titel": "894. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-02-08",
       "zeit": "18:00",
       "endeZeit": null,
@@ -160,7 +160,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-02-08-6"
     },
     {
-      "titel": "896. Montagsdemo gegen Stuttgart 21",
+      "titel": "895. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-02-15",
       "zeit": "18:00",
       "endeZeit": null,
@@ -174,7 +174,7 @@
       "id": "Montagsdemo (Parkschützer)-2027-02-15-7"
     },
     {
-      "titel": "897. Montagsdemo gegen Stuttgart 21",
+      "titel": "896. Montagsdemo gegen Stuttgart 21",
       "datum": "2027-02-22",
       "zeit": "18:00",
       "endeZeit": null,
